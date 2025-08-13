@@ -1,0 +1,128 @@
+@import '../../styles/variables.scss';
+
+.hero {
+    height: 100vh;
+    width: 100%;
+    position: relative;
+
+    .container{
+        display: flex;
+  }
+}
+
+/*SLIDER SECTION*/
+
+.slider__content{
+    width: 40%;
+
+    .slider__text{
+        height: 90%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+
+        h1{
+            font-size: 3rem;
+            width: 60%;
+        }
+
+        p{
+            font-weight: var(--font-weight-500);
+            color: var(--grey-500);
+            line-height: 1.5rem;
+            width: 60%;
+            margin-top: 2rem;
+      
+        }
+
+        h2{
+            text-transform: uppercase;
+            font-weight: var(--font-weight-600);
+            font-size: 1rem;
+            letter-spacing: 1rem;
+            margin-top: 2rem;
+            width: 60%;
+            cursor: pointer;
+        }
+
+        h2:hover{
+            
+          img{
+            animation: pulse 1s 
+          }
+
+        @keyframes pulse {
+        0% {
+            transform: translate(0px);
+        }
+        50% {
+            transform: translate(20px);
+        }
+        100% {
+            transform: translate(0px);
+        }
+        }
+      }
+    }
+
+    .slider__btns{
+        height: 10%;
+
+        .slider__btn{
+            height: 100%;
+            width: 6rem;
+            background-color: var(--black);
+            border: none;
+            cursor: pointer;
+        }
+        
+        .slider__btn:hover{
+            transition: 0.3s ease;
+            background-color: var(--grey-500);
+        }
+    }
+}
+
+/*ABOUT SECTION*/
+
+.about{
+    display: flex;
+    width: 100%;
+    height: calc(100vh - 70vh);
+
+    .about__content{
+        max-width: 40%;
+        padding: 5.5rem 5rem;
+
+        .about__header{
+            font-size: 1.2rem;
+            text-transform: uppercase;
+            font-weight: var(--font-weight-700);
+            letter-spacing: 2px;
+        }
+
+        .about__text{
+            margin-top: 2rem;
+            color: var(--grey-500);
+            line-height: 1.5rem;
+        }
+    }
+
+    .about__img-styling{
+         width: 33%;
+        height: 100%;
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+
+    .about__img-1{
+      
+        background-image: url(../../assets/images/image-about-dark.jpg);
+    }
+
+    .about__img-2{
+       
+        background-image: url(../../assets/images/image-about-light.jpg);
+    }
+}
