@@ -1,0 +1,30 @@
+
+.nav__container {
+  display: flex;
+  align-items: center;
+  position: absolute;
+  padding: 3rem;
+  
+  .logo{
+    margin-left: 2rem;
+  }
+
+     .nav__mobile-icon{
+        display: none;
+    }
+}
+
+@media (max-width: 900px) {
+  .nav__container{
+    width: 100% ;
+
+    .logo{
+      margin: auto;
+    }
+
+    .nav__mobile-icon{
+        display: block;
+    }
+  }
+
+}

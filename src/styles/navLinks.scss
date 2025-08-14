@@ -1,0 +1,42 @@
+.nav{
+    margin-left: 5rem;
+    padding: 1rem;
+
+    .nav__list{
+            display: flex;
+            list-style: none;
+
+            .nav__item{
+
+              position: relative;
+              margin-right: 2rem;
+
+            }
+         
+    }
+}
+
+@mixin link-styling($color: white, $height: 3px, $offset: -5px){
+   color: $color;
+   text-decoration: none;
+   font-weight: var(--font-weight-600);
+   position: relative;
+    
+   &::after {
+        position: absolute;
+        content: '';
+        height: $height;
+        background-color: $color;
+        width: 100%;
+        right: 0;
+        bottom: $offset;
+        transform: scaleX(0);
+        transition: transform 0.3s ease;
+        transform-origin: center;
+  }
+
+  &:hover::after {
+    transform: scaleX(1);
+  }
+}
+

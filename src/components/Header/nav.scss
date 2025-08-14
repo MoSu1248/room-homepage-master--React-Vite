@@ -1,0 +1,32 @@
+@use '../../styles/variables.scss' as *;
+@use '../../styles/navLinks.scss' as *;
+
+/*NAV STYLING*/
+
+.nav{
+    margin-left: 5rem;
+    padding: 1rem;
+
+    .nav__list{
+            display: flex;
+            list-style: none;
+
+            .nav__item{
+
+              position: relative;
+              margin-right: 2rem;
+
+            }
+            
+            .nav__link{
+                @include link-styling(var(--white), 3px, -5px);
+            }
+    }
+}
+
+
+@media (max-width: 900px) {
+  .nav{
+    display: none;
+  }
+}

@@ -1,4 +1,5 @@
-import Nav from '../Nav/Nav';
+import Nav from '../Header/Nav';
+import Header from '../Header/Header';
 import Slider from '../Slider/Slider';
 import './hero.scss';
 import Button_left from "../../assets/images/icon-angle-left.svg";
@@ -11,8 +12,6 @@ function Hero() {
 
 const [count, setCount] = useState(1);
 
-console.log(count);
-  
   function next(params) {
   
     if (params >= 3) {
@@ -30,13 +29,12 @@ console.log(count);
     else {
       setCount(params -= 1)  
     }
-    
 }
 
   return (
     <main>
     <section className="hero">
-      <Nav />
+        <Header />
       <div className='container'>
           <Slider slider = {count} />
         <div className="slider__content">
@@ -49,8 +47,8 @@ console.log(count);
             <h2>Shop Now <img src={Shop__arrow} alt="" /></h2>
             </div>
             <div className='slider__btns'>
-              <button className='slider__btn'onClick={()=>{previous(count)}}><img src={Button_left} alt="previous image"  /></button>
-              <button className='slider__btn' onClick={()=>{next(count)}}><img src={Button_right} alt="next image" /></button>
+              <button className='slider__btn left'onClick={()=>{previous(count)}}><img src={Button_left} alt="previous image"  /></button>
+              <button className='slider__btn right' onClick={()=>{next(count)}}><img src={Button_right} alt="next image" /></button>
             </div>
         </div>
         </div>

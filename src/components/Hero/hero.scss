@@ -1,4 +1,4 @@
-@import '../../styles/variables.scss';
+@use '../../styles/variables.scss' as *;
 
 .hero {
     height: 100vh;
@@ -124,5 +124,90 @@
     .about__img-2{
        
         background-image: url(../../assets/images/image-about-light.jpg);
+    }
+}
+
+@media (max-width:900px) {
+
+.hero {
+    .container{
+        display: flex;
+        flex-direction: column;
+  }
+}
+
+.slider__content{
+    width: 100%;
+    padding-bottom: 5rem;
+
+    .slider__text{
+        margin-top: 5rem;
+
+        p , h1 , h2{
+            width: 85%;
+        }
+
+        h1{
+            font-size: 2.5rem;
+        }
+    }
+
+    .slider__btn{
+        height: 4rem !important;
+        width: 4rem !important;
+        padding: 0;
+        position: absolute;
+        right: 0;
+        top: calc(40vh - 4rem) ;
+        z-index: 0;
+    }
+
+    .slider__btn.left{
+        margin-right: 4rem;
+    }
+}
+
+    .about{
+        flex-direction: column;
+        height: fit-content;
+
+        .about__content{
+        max-width: 100%;
+        padding: 4rem 1.4rem !important;
+        height: fit-content;
+
+    }
+
+        .about__img-styling{
+         width: 100%;
+        height: 30vh;
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+    }
+}
+
+@media (max-width:1400px) {
+
+.slider__content{
+    .slider__text{
+
+        p , h1 , h2{
+            width: 85%;
+        }
+
+        h1{
+            font-size: 2.5rem;
+        }
+    }
+
+}
+
+    .about{
+
+     .about__content{
+        
+        padding: 1.5rem 1rem;
+        }
     }
 }
